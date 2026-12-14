@@ -1,0 +1,41 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #090B10;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    letter-spacing: 8px;
+    font-size: 32px;
+}
+
+header p {
+    color: #888;
+    margin-top: 8px;
+}
+
+main {
+    padding: 20px;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 75vh;
+    background: #10141E;
+    border: 1px solid #252B3A;
+    border-radius: 12px;
+}
